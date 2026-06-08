@@ -1,0 +1,26 @@
+# ENV
+.env
+**/.env
+backend/.env
+backend/__pycache__/
+foodlens_deteksi/build/
+foodlens_deteksi/.dart_tool/
+*.pyc
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android Studio / VS Code
+.idea/
+.vscode/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
